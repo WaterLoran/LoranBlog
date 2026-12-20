@@ -1,6 +1,6 @@
 # Deepeval用于红队演练
 
-DeepEval的红队演练功能已完全迁移到其独立子项目 **DeepTeam** 中[reference:0]。你可以把它看作DeepEval在安全领域的“渗透测试”专项工具：DeepEval负责评估模型的回答质量，而DeepTeam负责模拟攻击，挖掘你的AI应用安全漏洞。
+DeepEval的红队演练功能已完全迁移到其独立子项目 **DeepTeam** 中。你可以把它看作DeepEval在安全领域的“渗透测试”专项工具：DeepEval负责评估模型的回答质量，而DeepTeam负责模拟攻击，挖掘你的AI应用安全漏洞。
 
 ### 🔐 DeepTeam 红队演练核心概念
 
@@ -116,7 +116,7 @@ DeepTeam内置了丰富的攻击“武器库”和“检测项目”，足以覆
 
 ### ☁️ 与 Confident AI 云端平台集成
 
-你还可以将 DeepTeam 与 Confident AI 平台集成，以获得更强大的管理能力。登录 Confident AI 后，可以同步红队测试结果，在云端获得可视化风险仪表盘[reference:14]。
+你还可以将 DeepTeam 与 Confident AI 平台集成，以获得更强大的管理能力。登录 Confident AI 后，可以同步红队测试结果，在云端获得可视化风险仪表盘。
 
 ```python
 # 登录 Confident AI

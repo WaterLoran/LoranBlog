@@ -7,12 +7,12 @@
 ### 🛠️ 1. 环境准备
 
 你需要完成以下准备工作：
-*   **Python版本**：请确保你的环境是 `Python 3.10` 或更高版本[reference:0][reference:1]。
+*   **Python版本**：请确保你的环境是 `Python 3.10` 或更高版本。
 *   **安装SDK**：通过`pip`安装核心库和官方工具集。
     ```bash
     pip install strands-agents strands-agents-tools
     ```
-    核心包提供了`Agent`类等基础功能[reference:2]，工具包则提供了`calculator`等内置工具，可直接使用[reference:3][reference:4]。
+    核心包提供了`Agent`类等基础功能，工具包则提供了`calculator`等内置工具，可直接使用。
 
 ### 🤖 2. 基础示例：一个带工具的智能体
 
@@ -36,9 +36,9 @@ print(result)
 
 **▶️ 代码详解**
 
-*   **`from strands_tools import calculator`**：导入了官方工具包中的一个内置计算器[reference:5]。
+*   **`from strands_tools import calculator`**：导入了官方工具包中的一个内置计算器。
 *   **`Agent(tools=[calculator])`**：初始化智能体，并将计算器作为其可用工具列表传入。这背后的核心理念是 **模型驱动编排 (Model-driven Orchestration)**：开发者只需为模型（Agent）定义角色（Prompt）和工具（Tools），AI模型便会自主决定如何规划和使用这些工具来解决问题。
-*   **`agent("...")`**：这是触发**智能体循环 (Agentic Loop)** 的核心入口。循环持续运行，在收到用户的复杂问题后，模型会先进行推理（如“需要进行除法运算”），然后调用计算器工具执行运算，最后组织语言形成回答返回给用户[reference:6]。
+*   **`agent("...")`**：这是触发**智能体循环 (Agentic Loop)** 的核心入口。循环持续运行，在收到用户的复杂问题后，模型会先进行推理（如“需要进行除法运算”），然后调用计算器工具执行运算，最后组织语言形成回答返回给用户。
 
 ### 🛠️ 3. 进阶示例：创建并使用自定义工具
 
@@ -73,7 +73,7 @@ print(result)
 
 **▶️ 代码详解**
 
-*   **`@tool` 装饰器**：这是`strands`提供的核心装饰器，用于将普通的Python函数转换为Agent能够识别和调用的工具[reference:7]。函数的**文档字符串（docstring）** 对工具的功能和参数进行了自然语言描述，这是AI模型理解何时以及如何使用该工具的关键。
+*   **`@tool` 装饰器**：这是`strands`提供的核心装饰器，用于将普通的Python函数转换为Agent能够识别和调用的工具。函数的**文档字符串（docstring）** 对工具的功能和参数进行了自然语言描述，这是AI模型理解何时以及如何使用该工具的关键。
 *   **自定义工具逻辑**：函数内部是你用Python实现的任何逻辑，这为智能体提供了极大的扩展性，使其能与任何API、数据库或本地系统进行交互。
 
 ### 🤝 4. 多智能体编排示例：路由器和专家
@@ -145,13 +145,13 @@ for query in test_queries:
 **▶️ 代码详解**
 
 *   **`math_expert`和`text_expert`**：我们创建了两个职责明确的 **专家智能体**，它们分别配置了专属的工具（`add`和`reverse_string`）和指令，各自只关注自己的专业领域。
-*   **`orchestrator`**：这是整个系统的“大脑”，即 **编排器 (Orchestrator)**。它的关键设置在于 `tools=[math_expert, text_expert]`，这意味着它将另外两个Agent **“作为工具”** 来调用，而不是直接去解决问题本身。这是一种强大的多智能体协作模式[reference:8][reference:9]。
+*   **`orchestrator`**：这是整个系统的“大脑”，即 **编排器 (Orchestrator)**。它的关键设置在于 `tools=[math_expert, text_expert]`，这意味着它将另外两个Agent **“作为工具”** 来调用，而不是直接去解决问题本身。这是一种强大的多智能体协作模式。
 *   **模型驱动路由**：编排器通过其`system_prompt`被赋予了“路由调度”的使命。当你向`orchestrator`提问时，它会自主分析用户意图（是数学问题还是文本问题），然后选择并调用合适的“专家”工具来处理，最后将结果返回给你。
 
 ### 📝 关键概念速览
 
-*   **Agent 类**：Strands Agents 的核心，所有智能体功能的入口。通过参数如`tools`、`system_prompt`和`name`来定制行为[reference:10][reference:11]。
-*   **`@tool` 装饰器**：将Python函数注册为Agent可调用的工具，是扩展智能体能力的关键。它的**文档字符串 (docstring)** 是模型理解工具用途的核心[reference:12]。
+*   **Agent 类**：Strands Agents 的核心，所有智能体功能的入口。通过参数如`tools`、`system_prompt`和`name`来定制行为。
+*   **`@tool` 装饰器**：将Python函数注册为Agent可调用的工具，是扩展智能体能力的关键。它的**文档字符串 (docstring)** 是模型理解工具用途的核心。
 *   **模型驱动编排**：开发者只需定义智能体的角色（Prompt）和工具（Tools），AI模型便能自主规划并调用工具来完成任务。
 *   **智能体循环 (Agentic Loop)**：Agent在每次被调用后内部运行的“感知-推理-行动”循环，是实现自主任务执行的基础。
 *   **多智能体协作**：通过将Agent作为工具，可以轻松构建复杂的协作系统，实现 **路由器+专家（Router+Specialists）**、**图工作流（Graph Workflows）** 等多种高级模式。

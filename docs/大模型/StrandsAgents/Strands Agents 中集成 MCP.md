@@ -1,23 +1,23 @@
 # Strands Agents 中集成 MCP
 
-在 Strands Agents 中集成 MCP，只需几行代码就能为你的 AI 智能体接入成千上万个标准化工具[reference:0]。这通常遵循“创建客户端 -> 发现工具 -> 注入智能体”三步模式，Strands 负责处理所有通信细节，让你的智能体轻松获得外部能力。
+在 Strands Agents 中集成 MCP，只需几行代码就能为你的 AI 智能体接入成千上万个标准化工具。这通常遵循“创建客户端 -> 发现工具 -> 注入智能体”三步模式，Strands 负责处理所有通信细节，让你的智能体轻松获得外部能力。
 
 ### 🧠 什么是 MCP？
 
-**MCP** 是专为 AI 智能体设计的开放协议，用于标准化地连接外部服务[reference:1]。它为智能体提供“万能插头”，通过统一接口访问**任何**MCP 服务器（第三方工具、数据库或API），无需为每个工具编写单独代码，且 Strands 会自动处理通信细节[reference:2]。
+**MCP** 是专为 AI 智能体设计的开放协议，用于标准化地连接外部服务。它为智能体提供“万能插头”，通过统一接口访问**任何**MCP 服务器（第三方工具、数据库或API），无需为每个工具编写单独代码，且 Strands 会自动处理通信细节。
 
 ### ⚙️ 准备工作
 
-1.  **确认环境**：需要 `Python 3.10` 或更高版本[reference:3]。
+1.  **确认环境**：需要 `Python 3.10` 或更高版本。
 2.  **安装依赖**：
     ```bash
     pip install strands-agents strands-agents-tools mcp
     ```
-    `strands-agents-tools` 提供了 `MCPClient`[reference:4], `mcp` 库提供了创建服务器和客户端的底层工具[reference:5]。
+    `strands-agents-tools` 提供了 `MCPClient`, `mcp` 库提供了创建服务器和客户端的底层工具。
 
 ### 🔌 连接 MCP 服务器
 
-Strands 的 `MCPClient` 支持多种连接方式[reference:6]，以覆盖不同的部署场景，最常用的是 Stdio 和 Streamable HTTP。
+Strands 的 `MCPClient` 支持多种连接方式，以覆盖不同的部署场景，最常用的是 Stdio 和 Streamable HTTP。
 
 #### 1. Stdio 集成：连接本地进程
 
@@ -53,10 +53,10 @@ with mcp_client:
 ```
 
 **代码解释**：
-*   **`MCPClient`**：这是桥梁，负责管理与 MCP 服务器的连接[reference:7]。
-*   **`StdioServerParameters`**：描述要启动的本地进程。`command="uvx"` 和 `args=["..."]` 告诉 Strands 如何启动这个服务器[reference:8]。
-*   **上下文管理器 (`with mcp_client:`)**：确保连接被正确打开和关闭，是**必须**的使用模式[reference:9]。
-*   **`list_tools_sync()`**：Strands 通过此方法自动发现服务器提供的所有工具，并将它们转换为 Agent 能直接使用的 `Tool` 对象[reference:10]。
+*   **`MCPClient`**：这是桥梁，负责管理与 MCP 服务器的连接。
+*   **`StdioServerParameters`**：描述要启动的本地进程。`command="uvx"` 和 `args=["..."]` 告诉 Strands 如何启动这个服务器。
+*   **上下文管理器 (`with mcp_client:`)**：确保连接被正确打开和关闭，是**必须**的使用模式。
+*   **`list_tools_sync()`**：Strands 通过此方法自动发现服务器提供的所有工具，并将它们转换为 Agent 能直接使用的 `Tool` 对象。
 
 #### 2. HTTP/SSE 集成：连接远程服务
 
@@ -82,7 +82,7 @@ with mcp_client:
 
 **代码解释**：
 *   这里的关键是使用 `streamablehttp_client` 替代了 `stdio_client`。
-*   `MCP_SERVER_URL` 是远程 MCP 服务的地址。这使得你的智能体可以轻松集成由团队其他成员或第三方提供的标准化工具服务[reference:11]。
+*   `MCP_SERVER_URL` 是远程 MCP 服务的地址。这使得你的智能体可以轻松集成由团队其他成员或第三方提供的标准化工具服务。
 
 ### 🤖 实践案例：构建一个试题小助手
 
@@ -171,9 +171,9 @@ with mcp_client:
 
 ### ⚠️ 关键注意事项
 
-*   **生命周期管理**：所有与 MCP 服务器的交互**必须**在 `with mcp_client:` 的上下文管理器内部进行。这是保证连接正常建立和关闭的关键[reference:12]。
+*   **生命周期管理**：所有与 MCP 服务器的交互**必须**在 `with mcp_client:` 的上下文管理器内部进行。这是保证连接正常建立和关闭的关键。
 *   **本地开发**：对于本地开发，`stdio` 连接非常方便，因为它无需网络配置。`FastMCP` 也支持 `stdio`，只需在 `run` 方法中设置 `transport="stdio"`。
 *   **部署**：在生产环境，通常将 MCP 服务器作为独立服务部署，智能体则通过 `streamablehttp_client` 与其连接。
-*   **高级功能**：除了工具调用，Strands 的 MCP 客户端还支持列出和读取服务器上的资源，这为更复杂的应用场景（如访问文件或数据库）提供了可能[reference:13]。
+*   **高级功能**：除了工具调用，Strands 的 MCP 客户端还支持列出和读取服务器上的资源，这为更复杂的应用场景（如访问文件或数据库）提供了可能。
 
 通过以上方式，你可以用标准化的接口，为你的智能体高效地接入和管理各类工具。

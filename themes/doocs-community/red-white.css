@@ -1,0 +1,172 @@
+/**
+ * 红白色系 Red-White — adapted from gzh-design-skill (isjiamu/gzh-design-skill)
+ * Editorial red: bold red chapter rule, pink underlines, red gradient divider.
+ * Layers on the built-in default theme (marketplace theme format).
+ * Recommended: primaryColor #DC2626, fontSize 15px.
+ */
+
+/* ==================== Container ==================== */
+section,
+#output .container {
+  color: #374151;
+  line-height: 1.75;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== H1 ==================== */
+h1 {
+  display: block;
+  border-bottom: none;
+  margin: 1em 0 0.5em;
+  color: #1C1917;
+  font-size: calc(var(--md-font-size) * 1.5);
+  font-weight: 800;
+  text-align: left;
+}
+
+/* ==================== H2 (chapter title with red rule) ==================== */
+h2 {
+  display: block;
+  padding-bottom: 0.75em;
+  border-bottom: 3px solid var(--md-primary-color);
+  margin: 2.5em 0 1.5em;
+  color: #1C1917;
+  background: transparent;
+  font-size: calc(var(--md-font-size) * 1.125);
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-align: left;
+}
+
+/* ==================== H3 (red left bar) ==================== */
+h3 {
+  padding-left: 10px;
+  border-left: 3px solid var(--md-primary-color);
+  margin: 1.75em 0 0.875em;
+  color: #1C1917;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+/* ==================== H4-H6 ==================== */
+h4 {
+  margin: 1.5em 0 0.75em;
+  color: #1C1917;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  font-weight: 800;
+}
+
+h5,
+h6 {
+  margin: 1.25em 0 0.5em;
+}
+
+/* ==================== Paragraph ==================== */
+p {
+  margin: 0 0 1.25em;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  color: #374151;
+}
+
+/* ==================== Blockquote (soft red panel) ==================== */
+blockquote {
+  padding: 1.125em 1.25em;
+  border: 1px solid #FECACA;
+  border-radius: 10px;
+  margin: 0 0 1.5em;
+  background: #FEF2F2;
+}
+
+blockquote > p {
+  margin: 0;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* ==================== Code ==================== */
+.codespan {
+  padding: 2px 6px;
+  border: none;
+  border-radius: 4px;
+  background: #F3F4F6;
+  color: #1F2937;
+  font-size: 90%;
+  font-weight: 600;
+}
+
+pre.code__pre,
+.hljs.code__pre {
+  box-shadow: 0 4px 16px rgba(220, 38, 38, 0.1);
+}
+
+/* ==================== Images ==================== */
+img {
+  border-radius: 12px;
+}
+
+figcaption,
+.md-figcaption {
+  color: #9CA3AF;
+}
+
+/* ==================== Lists ==================== */
+ol,
+ul {
+  color: #374151;
+}
+
+li {
+  margin: 0.4em 8px;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* ==================== Horizontal rule (red gradient) ==================== */
+hr {
+  height: 1px;
+  border: none;
+  background: linear-gradient(to right, transparent, #FCA5A5, #DC2626, #FCA5A5, transparent);
+  -webkit-transform: none;
+  transform: none;
+  margin: 2em 0;
+}
+
+/* ==================== Links ==================== */
+a {
+  color: var(--md-primary-color);
+}
+
+/* ==================== Tables ==================== */
+th {
+  padding: 0.5em 0.75em;
+  border: none;
+  background: var(--md-primary-color);
+  color: #fff;
+  font-weight: 700;
+}
+
+td {
+  padding: 0.5em 0.75em;
+  border: none;
+  border-bottom: 1px solid #E5E7EB;
+  color: #374151;
+}
+
+/* ==================== Markup ==================== */
+.markup-highlight {
+  padding: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, transparent 60%, #FECACA 60%);
+  color: #1C1917;
+  font-weight: 700;
+}
+
+.markup-underline {
+  border-bottom: 2px solid #FECACA;
+  font-weight: 600;
+  text-decoration: none;
+}

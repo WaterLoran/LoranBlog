@@ -58,19 +58,19 @@ if __name__ == "__main__":
 ```
 
 #### 💡 代码解释
-*   **`memory.search(query=message, ...)`**: 接收你输入的文本（如“我讨厌辣的食物”），通过语义搜索在 Mem0 里找到最相关的 3 条记忆，然后把它们取出来备用[reference:0]。
-*   **`memory.add(messages, ...)`**: 将你和 AI 的对话内容加入 Mem0。它不仅能记录事实，还能理解对话中隐含的信息（比如记住你“不喜欢恐怖片”）[reference:1][reference:2]。
-*   **`user_id`**: Mem0 用它来区分不同用户的记忆空间，这样每个人都会有自己的专属记忆[reference:3]。
+*   **`memory.search(query=message, ...)`**: 接收你输入的文本（如“我讨厌辣的食物”），通过语义搜索在 Mem0 里找到最相关的 3 条记忆，然后把它们取出来备用。
+*   **`memory.add(messages, ...)`**: 将你和 AI 的对话内容加入 Mem0。它不仅能记录事实，还能理解对话中隐含的信息（比如记住你“不喜欢恐怖片”）。
+*   **`user_id`**: Mem0 用它来区分不同用户的记忆空间，这样每个人都会有自己的专属记忆。
 
 #### 🚀 进阶尝试
-*   修改 `limit=5`，让 AI 参考更多记忆，回复更全面[reference:4]。
-*   在 `memory.add()` 时加入 `metadata` 参数，如 `metadata={"category": "personal"}`, 方便后续按类别管理记忆[reference:5]。
-*   将 OpenAI 换成你喜欢的其他模型，Mem0 在模型上很灵活[reference:6]。
+*   修改 `limit=5`，让 AI 参考更多记忆，回复更全面。
+*   在 `memory.add()` 时加入 `metadata` 参数，如 `metadata={"category": "personal"}`, 方便后续按类别管理记忆。
+*   将 OpenAI 换成你喜欢的其他模型，Mem0 在模型上很灵活。
 
 ---
 
 ### 🌐 Demo 2：使用 Mem0 与 CrewAI 构建旅行规划智能体（进阶多智能体）
-这个例子展示了如何将 Mem0 集成到流行的**多智能体框架 CrewAI** 中，打造一个能记住用户偏好的旅行规划师[reference:7]。
+这个例子展示了如何将 Mem0 集成到流行的**多智能体框架 CrewAI** 中，打造一个能记住用户偏好的旅行规划师。
 
 #### 1. 安装依赖
 ```bash
@@ -121,12 +121,12 @@ crew = Crew(agents=[travel_agent], tasks=[plan_task], process=Process.sequential
 result = crew.kickoff()
 print(result)
 ```
-**核心解读**：这个智能体无需你每次重复，它自己就能从 Mem0 里“回忆”起你是海滩和Airbnb爱好者，并基于此给出定制化建议[reference:8]。
+**核心解读**：这个智能体无需你每次重复，它自己就能从 Mem0 里“回忆”起你是海滩和Airbnb爱好者，并基于此给出定制化建议。
 
 ---
 
 ### 🛠️ Demo 3：在 LangChain 中将记忆作为工具（Tool 模式）
-如果你已经在用 LangChain，可以把 Mem0 包装成一个**工具（Tool）**，让智能体在需要时主动去调用它来存取记忆，这种模式非常灵活[reference:9]。
+如果你已经在用 LangChain，可以把 Mem0 包装成一个**工具（Tool）**，让智能体在需要时主动去调用它来存取记忆，这种模式非常灵活。
 
 #### 1. 安装与初始化
 ```bash
@@ -176,7 +176,7 @@ search_tool = StructuredTool.from_function(
 ---
 
 ### 🚀 Demo 4：Node.js 环境下的对话机器人（全量版）
-如果你习惯用 Node.js，Mem0 也有官方 SDK。这是一个完整的命令行程序，非常适合后端服务集成[reference:10]。
+如果你习惯用 Node.js，Mem0 也有官方 SDK。这是一个完整的命令行程序，非常适合后端服务集成。
 
 #### 1. 初始化项目与安装依赖
 ```bash
@@ -243,7 +243,7 @@ main().catch(console.error);
 ---
 
 ### 🔍 Demo 5：高级内存管理（增、删、改、查、历史）
-如果你的应用需要更精细地控制记忆，可以直接调用 Mem0 的核心 API[reference:11]。
+如果你的应用需要更精细地控制记忆，可以直接调用 Mem0 的核心 API。
 
 #### 代码示例及功能说明
 ```python
@@ -274,10 +274,10 @@ m.reset()                      # 谨慎使用！
 ```
 
 ### 🚀 入门指引：从本地到云端
-*   **Open Source (Self-Hosted)**：适合开发测试。可以直接用上面的代码，它会默认使用本地文件存储[reference:12]。
-*   **Mem0 Platform (Hosted)**：适合生产环境。需要去 [Mem0 Platform](https://app.mem0.ai) 注册获取 `MEM0_API_KEY`[reference:13]。
+*   **Open Source (Self-Hosted)**：适合开发测试。可以直接用上面的代码，它会默认使用本地文件存储。
+*   **Mem0 Platform (Hosted)**：适合生产环境。需要去 [Mem0 Platform](https://app.mem0.ai) 注册获取 `MEM0_API_KEY`。
     *   代码中将 `from mem0 import Memory` 改为 `from mem0 import MemoryClient`，并用 `client = MemoryClient(api_key="你的API Key")` 初始化。
-*   **环境变量**：无论是 OpenAI 还是 Mem0 的 API Key，都建议通过环境变量设置，保证安全性[reference:14]。
+*   **环境变量**：无论是 OpenAI 还是 Mem0 的 API Key，都建议通过环境变量设置，保证安全性。
 
 ### 💡 总结与进阶思路
 这些 Demo 展示了 Mem0 从基础到高级的几种用法。**入门级 Demo** 是理解其核心流程的最好起点；**集成 Demo**（如 CrewAI）则展示了它在更复杂系统中的应用价值。掌握了这些，你就能很自然地为 AI 应用构建出智能、持久的记忆系统了。

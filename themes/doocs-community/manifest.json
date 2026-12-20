@@ -1,0 +1,96 @@
+{
+  "source": "doocs/md marketplace",
+  "syncedAt": "2026-09-12T04:23:36.605Z",
+  "themes": [
+    {
+      "id": "1befc83e-eb62-48a8-b5c0-61f8093a3eae",
+      "slug": "ocean-calm",
+      "name": "深海静谧",
+      "description": "深邃冷静的蓝色调专业排版，适合技术文章与商业分析。建议主色 #4a7c9b。",
+      "version": "1.0.1",
+      "primaryColor": "#4a7c9b",
+      "author": "yanglbme"
+    },
+    {
+      "id": "de9126f9-4825-4e88-8e7e-017de7ed959a",
+      "slug": "spring-fresh",
+      "name": "春日清新",
+      "description": "清新自然的绿色调轻盈排版，适合旅行日记与自然主题。建议主色 #6b9b7a。",
+      "version": "1.0.1",
+      "primaryColor": "#6b9b7a",
+      "author": "yanglbme"
+    },
+    {
+      "id": "db457eb7-1ee6-4cf1-8741-fe6ff27d012b",
+      "slug": "autumn-warm",
+      "name": "秋日暖光",
+      "description": "温暖治愈的橙色调文艺排版，适合情感故事与生活随笔。建议主色 #d97758。",
+      "version": "1.0.1",
+      "primaryColor": "#d97758",
+      "author": "yanglbme"
+    },
+    {
+      "id": "70b78b6b-4a09-4349-b8a2-c65e6fd307bf",
+      "slug": "graphite-minimal",
+      "name": "石墨极简",
+      "description": "灰阶极简风：细线章节标题、直角引用块、克制留白。适配自 gzh-design-skill，建议字号 15px。",
+      "version": "1.0.0",
+      "primaryColor": "#52525B",
+      "author": "acbin"
+    },
+    {
+      "id": "ca73ddff-da23-4a37-9cee-c8db07a493d7",
+      "slug": "zen-whitespace",
+      "name": "留白禅意",
+      "description": "禅意留白风：衬线标题、短下划线章节题、大留白节奏。适配自 gzh-design-skill，建议字号 15px。",
+      "version": "1.0.0",
+      "primaryColor": "#4A5D52",
+      "author": "acbin"
+    },
+    {
+      "id": "c18534c3-3d12-4775-bc9e-7cfb11ab5eb1",
+      "slug": "moyu-ticket",
+      "name": "摸鱼票据",
+      "description": "票据纸感风：米黄纸底、黑线章节标题、虚线撕票分割线。适配自 gzh-design-skill，建议字号 14px。",
+      "version": "1.0.0",
+      "primaryColor": "#059669",
+      "author": "acbin"
+    },
+    {
+      "id": "e336c606-a566-4fe0-a593-3d44b0928868",
+      "slug": "moyu-green",
+      "name": "摸鱼绿",
+      "description": "翡翠绿杂志风：黄色荧光笔小标题、虚线引用框、绿色标记下划线。适配自 gzh-design-skill，建议字号 15px。",
+      "version": "1.0.0",
+      "primaryColor": "#059669",
+      "author": "acbin"
+    },
+    {
+      "id": "d312fa91-f9b1-4fcc-a1af-2834e337c949",
+      "slug": "olive-journal",
+      "name": "橄榄手记",
+      "description": "橄榄手记风：暖米底、橙色底纹小标题、橄榄灰边框。适配自 gzh-design-skill，建议字号 14px。",
+      "version": "1.0.0",
+      "primaryColor": "#ED7B2F",
+      "author": "acbin"
+    },
+    {
+      "id": "032f9029-0ae5-4904-8b9e-2da214b70b63",
+      "slug": "red-white",
+      "name": "红白",
+      "description": "红白对比色系：红色粗下划线章节标题、渐变红分割线、浅红引用块。适配自 gzh-design-skill，建议字号 15px。",
+      "version": "1.0.0",
+      "primaryColor": "#DC2626",
+      "author": "acbin"
+    },
+    {
+      "id": "a15a131b-5a2d-4e3a-b803-22eb32c0f6b2",
+      "slug": "simple-green",
+      "name": "简蓝",
+      "description": "",
+      "version": "1.0.5",
+      "primaryColor": "#388E8CFF",
+      "author": "lsx-xyg"
+    }
+  ]
+}

@@ -1,29 +1,29 @@
 # Strands Agents接入不同模型的API
 
-Strands Agents 的一大核心优势是其**模型无关（Model-Agnostic）** 的设计哲学[reference:0]。它提供了一个统一的接口，让你可以使用完全相同的 `Agent` 代码来调用不同的大语言模型（LLM），只需在初始化时替换不同的 `Model` 实例即可。这样，你的核心业务逻辑便能与底层的模型实现彻底解耦，增强了应用的灵活性与可维护性。
+Strands Agents 的一大核心优势是其**模型无关（Model-Agnostic）** 的设计哲学。它提供了一个统一的接口，让你可以使用完全相同的 `Agent` 代码来调用不同的大语言模型（LLM），只需在初始化时替换不同的 `Model` 实例即可。这样，你的核心业务逻辑便能与底层的模型实现彻底解耦，增强了应用的灵活性与可维护性。
 
 ---
 
 ### 🎯 支持的模型提供商总览
 
-Strands Agents 内置了对众多主流模型提供商的支持，下面是截至当前版本（`v1.21.0`）的完整列表[reference:1]：
+Strands Agents 内置了对众多主流模型提供商的支持，下面是截至当前版本（`v1.21.0`）的完整列表：
 
 | 提供商 (Provider)   | 说明                                                         | 所需依赖/配置              |
 | :------------------ | :----------------------------------------------------------- | :------------------------- |
-| **Amazon Bedrock**  | 默认提供者[reference:2]，通过AWS访问Claude, Llama等模型[reference:3] | AWS凭证、模型权限          |
-| **Anthropic**       | 直接调用Anthropic的Claude系列模型[reference:4]               | `anthropic`包              |
-| **Google Gemini**   | 支持Gemini模型，可集成Google搜索、代码执行等原生工具[reference:5] | `google-generativeai`包    |
-| **OpenAI**          | 调用OpenAI的GPT系列模型[reference:6]                         | `openai`包                 |
-| **LiteLLM**         | 统一接口，通过一个模型ID调用超100种LLM提供商[reference:7]    | `litellm`包                |
-| **Ollama**          | 连接本地运行的Ollama服务，支持Llama, Mistral等开源模型[reference:8] | `ollama`包，本地Ollama服务 |
-| **LlamaAPI**        | 通过官方API访问Llama模型[reference:9]                        | `llama-api-client`包       |
-| **Writer**          | 访问Writer公司的模型[reference:10]                           | Writer API密钥             |
-| **Cohere**          | 访问Cohere公司的模型[reference:11]                           | Cohere API密钥             |
-| **Clova Studio**    | Naver Cloud的韩国特化模型[reference:12]                      | `strands-clova`包，API密钥 |
-| **Llama.cpp**       | 连接本地运行的llama.cpp服务[reference:13]                    | 本地llama.cpp服务          |
-| **自定义 (Custom)** | 接入任何其他API或自建模型[reference:14]                      | -                          |
+| **Amazon Bedrock**  | 默认提供者，通过AWS访问Claude, Llama等模型 | AWS凭证、模型权限          |
+| **Anthropic**       | 直接调用Anthropic的Claude系列模型               | `anthropic`包              |
+| **Google Gemini**   | 支持Gemini模型，可集成Google搜索、代码执行等原生工具 | `google-generativeai`包    |
+| **OpenAI**          | 调用OpenAI的GPT系列模型                         | `openai`包                 |
+| **LiteLLM**         | 统一接口，通过一个模型ID调用超100种LLM提供商    | `litellm`包                |
+| **Ollama**          | 连接本地运行的Ollama服务，支持Llama, Mistral等开源模型 | `ollama`包，本地Ollama服务 |
+| **LlamaAPI**        | 通过官方API访问Llama模型                        | `llama-api-client`包       |
+| **Writer**          | 访问Writer公司的模型                           | Writer API密钥             |
+| **Cohere**          | 访问Cohere公司的模型                           | Cohere API密钥             |
+| **Clova Studio**    | Naver Cloud的韩国特化模型                      | `strands-clova`包，API密钥 |
+| **Llama.cpp**       | 连接本地运行的llama.cpp服务                    | 本地llama.cpp服务          |
+| **自定义 (Custom)** | 接入任何其他API或自建模型                      | -                          |
 
-> **注意**：对于除 `Bedrock` 以外的所有云服务提供商，你都需要提供API密钥或相应的认证信息[reference:15][reference:16]。
+> **注意**：对于除 `Bedrock` 以外的所有云服务提供商，你都需要提供API密钥或相应的认证信息。
 
 ---
 
@@ -53,7 +53,7 @@ bedrock_model = BedrockModel(
 agent = Agent(model=bedrock_model)
 result = agent("什么是Agentic AI？")
 ```
-> **注意**：你需要提前配置好AWS凭证并确保在所选区域（默认为 `us-west-2`）具有模型的访问权限[reference:17]。
+> **注意**：你需要提前配置好AWS凭证并确保在所选区域（默认为 `us-west-2`）具有模型的访问权限。
 
 **2. 使用 OpenAI**
 ```python
@@ -103,7 +103,7 @@ result = agent("什么是本地部署大语言模型？")
 
 #### 1. 动态模型切换：使用 `create_model` 工厂函数
 
-如果你的应用需要在不同场景下使用不同模型，或者希望根据配置文件动态选择，可以使用工具包提供的 `create_model` 工厂函数[reference:18]。它支持通过环境变量或显式参数来创建模型实例[reference:19]。
+如果你的应用需要在不同场景下使用不同模型，或者希望根据配置文件动态选择，可以使用工具包提供的 `create_model` 工厂函数。它支持通过环境变量或显式参数来创建模型实例。
 
 ```python
 from strands.tools import create_model
@@ -116,7 +116,7 @@ agent = Agent(model=model)
 
 #### 2. 自定义模型提供者
 
-要接入官方尚未支持的模型，你可以创建自定义的模型提供者。这需要继承 `strands.models.Model` 类并实现其抽象方法[reference:20]。
+要接入官方尚未支持的模型，你可以创建自定义的模型提供者。这需要继承 `strands.models.Model` 类并实现其抽象方法。
 
 ```python
 from strands.models import Model
@@ -150,11 +150,11 @@ class MyCustomModel(Model):
                 async for chunk in response.content:
                     yield StreamEvent(text=chunk.decode())
 ```
-> **注意**：`stream` 方法是模型集成的核心。如果使用同步客户端，建议将其包装在线程中执行，以避免阻塞异步事件循环[reference:21]。
+> **注意**：`stream` 方法是模型集成的核心。如果使用同步客户端，建议将其包装在线程中执行，以避免阻塞异步事件循环。
 
 #### 3. 自定义HTTP客户端与高级网络配置
 
-对于 OpenAI 和 Gemini 等模型，你可以传入一个预先配置好的 `httpx.AsyncClient` 实例，以实现更精细的网络控制，如设置代理、超时和连接池[reference:22]。
+对于 OpenAI 和 Gemini 等模型，你可以传入一个预先配置好的 `httpx.AsyncClient` 实例，以实现更精细的网络控制，如设置代理、超时和连接池。
 
 ```python
 import httpx
@@ -170,7 +170,7 @@ model = OpenAIModel(model_id="gpt-4o-mini", client=custom_client)
 
 #### 4. 基于钩子的智能重试机制
 
-在生产环境中，网络抖动或速率限制可能导致模型调用失败。你可以利用 `AfterModelCallEvent` 钩子，实现自定义的智能重试逻辑[reference:23]。下面的示例展示了遇到服务不可用错误时进行指数退避重试。
+在生产环境中，网络抖动或速率限制可能导致模型调用失败。你可以利用 `AfterModelCallEvent` 钩子，实现自定义的智能重试逻辑。下面的示例展示了遇到服务不可用错误时进行指数退避重试。
 
 ```python
 from strands.hooks import AfterModelCallEvent, HookProvider
@@ -197,7 +197,7 @@ class RetryOnServiceUnavailable(HookProvider):
 
 ### 🚀 部署与最佳实践
 
-*   **默认行为**：如果创建 `Agent` 时不指定 `model` 参数，Strands Agents 会默认使用 Amazon Bedrock 并调用一个默认的 Claude 模型[reference:24]。
+*   **默认行为**：如果创建 `Agent` 时不指定 `model` 参数，Strands Agents 会默认使用 Amazon Bedrock 并调用一个默认的 Claude 模型。
 *   **本地开发**：对于测试或无需云端大模型的场景，**Ollama** 提供了极佳的开发体验。
-*   **环境变量管理凭证**：切勿在代码中硬编码API密钥。务必使用环境变量或AWS IAM角色等安全方式管理凭证[reference:25]。
+*   **环境变量管理凭证**：切勿在代码中硬编码API密钥。务必使用环境变量或AWS IAM角色等安全方式管理凭证。
 *   **选择合适的模型**：根据任务复杂度和对延迟、成本的要求，在强大的旗舰模型（如Claude 3.5 Sonnet、GPT-4o）与轻快、经济的模型（如Claude Haiku、Gemini Flash）之间进行权衡。

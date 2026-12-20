@@ -1,0 +1,182 @@
+/**
+ * 橄榄手记 Olive Journal — adapted from gzh-design-skill (isjiamu/gzh-design-skill)
+ * Editorial journal: warm off-white paper, olive-gray borders, orange accent
+ * reserved for key underlines and the H3 marker wash. Small 6px radius throughout.
+ * Layers on the built-in default theme (marketplace theme format).
+ * Recommended: primaryColor #ED7B2F, fontSize 14px, font IBM Plex Sans / sans.
+ */
+
+/* ==================== Container (warm off-white) ==================== */
+section,
+#output .container {
+  padding: 8px;
+  background-color: #FDFDF8;
+  color: #4D4F46;
+  line-height: 1.75;
+}
+
+/* ==================== H1 ==================== */
+h1 {
+  display: block;
+  border-bottom: none;
+  margin: 1em 0 0.5em;
+  color: #23251D;
+  font-size: calc(var(--md-font-size) * 1.5);
+  font-weight: 800;
+  text-align: left;
+}
+
+/* ==================== H2 (section title with olive rule) ==================== */
+h2 {
+  display: block;
+  padding-bottom: 0.625em;
+  border-bottom: 1px solid #BFC1B7;
+  margin: 1.5em 0 1.25em;
+  color: #23251D;
+  background: transparent;
+  font-size: calc(var(--md-font-size) * 1.0625);
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+
+/* ==================== H3 (orange marker wash) ==================== */
+h3 {
+  display: inline-block;
+  padding: 0 2px;
+  border-left: none;
+  margin: 1.5em 0 0.75em;
+  color: #23251D;
+  box-shadow: inset 0 -0.5em 0 color-mix(in srgb, var(--md-primary-color) 18%, transparent);
+  font-size: calc(var(--md-font-size) * 1.125);
+  font-weight: 700;
+}
+
+/* ==================== H4-H6 ==================== */
+h4 {
+  margin: 1.5em 0 0.75em;
+  color: #4D4F46;
+  font-size: calc(var(--md-font-size) * 0.875);
+  font-weight: 600;
+}
+
+h5,
+h6 {
+  margin: 1.25em 0 0.5em;
+  color: #23251D;
+}
+
+/* ==================== Paragraph ==================== */
+p {
+  margin: 0 0 1em;
+  font-size: calc(var(--md-font-size) * 0.875);
+  line-height: 1.9;
+  color: #4D4F46;
+}
+
+/* ==================== Bold (dark ink, not accent) ==================== */
+strong {
+  color: #23251D;
+}
+
+/* ==================== Blockquote (key-point card) ==================== */
+blockquote {
+  padding: 1em 1.125em;
+  border: 1px solid #BFC1B7;
+  border-radius: 6px;
+  margin: 1.5em 0;
+  background: #EEEFE9;
+}
+
+blockquote > p {
+  margin: 0;
+  line-height: 1.8;
+  color: #4D4F46;
+}
+
+/* ==================== Code ==================== */
+.codespan {
+  padding: 2px 6px;
+  border: 1px solid #B6B7AF;
+  border-radius: 4px;
+  background: #EEEFE9;
+  color: #23251D;
+  font-family: ui-monospace, Menlo, Monaco, Consolas, monospace;
+  font-size: 90%;
+}
+
+pre.code__pre,
+.hljs.code__pre {
+  border-radius: 6px;
+}
+
+/* ==================== Images ==================== */
+img {
+  border: 1px solid #BFC1B7;
+  border-radius: 6px;
+}
+
+figcaption,
+.md-figcaption {
+  color: #9EA096;
+}
+
+/* ==================== Lists ==================== */
+ol,
+ul {
+  color: #4D4F46;
+}
+
+li {
+  margin: 0.5em 8px;
+  font-size: calc(var(--md-font-size) * 0.875);
+  line-height: 1.8;
+  color: #4D4F46;
+}
+
+/* ==================== Horizontal rule (solid olive) ==================== */
+hr {
+  height: 0;
+  border: none;
+  border-top: 2px solid #BFC1B7;
+  -webkit-transform: none;
+  transform: none;
+  margin: 1.5em 0;
+}
+
+/* ==================== Links ==================== */
+a {
+  color: var(--md-primary-color);
+}
+
+/* ==================== Tables (olive grid) ==================== */
+th {
+  padding: 0.625em 0.75em;
+  border: 1px solid #BFC1B7;
+  background: #EEEFE9;
+  color: #23251D;
+  font-weight: 800;
+}
+
+td {
+  padding: 0.625em 0.75em;
+  border: 1px solid #BFC1B7;
+  color: #4D4F46;
+}
+
+/* ==================== Markup ==================== */
+.markup-highlight {
+  padding: 1px 5px;
+  border: 1px solid #BFC1B7;
+  border-radius: 4px;
+  background: #EEEFE9;
+  color: #23251D;
+  font-weight: 600;
+}
+
+.markup-underline {
+  border-bottom: 2px solid var(--md-primary-color);
+  color: #23251D;
+  font-weight: 600;
+  text-decoration: none;
+}

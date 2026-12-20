@@ -3,7 +3,7 @@ docs/.vuepress/dist
 
 # 日志与敏感文件
 logs/
-password.txt
+.password
 .DS_Store
 assets-src/
 page-demo/

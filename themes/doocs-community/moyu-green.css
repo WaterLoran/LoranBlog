@@ -1,0 +1,179 @@
+/**
+ * 摸鱼绿 Moyu Green — adapted from gzh-design-skill (isjiamu/gzh-design-skill)
+ * Green magazine style: emerald accent, yellow highlighter, dashed quote box.
+ * Layers on the built-in default theme (marketplace theme format).
+ * Recommended: primaryColor #059669, fontSize 15px.
+ */
+
+/* ==================== Container ==================== */
+section,
+#output .container {
+  color: #374151;
+  line-height: 1.75;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== H1 (magazine headline) ==================== */
+h1 {
+  display: block;
+  border-bottom: none;
+  margin: 1em 0 0.5em;
+  color: #111827;
+  font-size: calc(var(--md-font-size) * 1.5);
+  font-weight: 900;
+  text-align: left;
+}
+
+/* ==================== H2 (chapter title) ==================== */
+h2 {
+  display: block;
+  padding-left: 10px;
+  border-left: 5px solid var(--md-primary-color);
+  margin: 2.5em 0 1.25em;
+  color: #111827;
+  background: transparent;
+  font-size: calc(var(--md-font-size) * 1.125);
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* ==================== H3 (yellow marker subtitle) ==================== */
+h3 {
+  display: inline-block;
+  padding: 0 4px;
+  border-left: none;
+  margin: 1.75em 0 0.875em;
+  color: #111827;
+  background: linear-gradient(180deg, transparent 65%, #FDE68A 65%);
+  font-size: calc(var(--md-font-size) * 0.9375);
+  font-weight: 900;
+}
+
+/* ==================== H4-H6 ==================== */
+h4 {
+  margin: 1.5em 0 0.75em;
+  color: #111827;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  font-weight: 800;
+}
+
+h5,
+h6 {
+  margin: 1.25em 0 0.5em;
+}
+
+/* ==================== Paragraph ==================== */
+p {
+  margin: 0 0 1em;
+  font-size: calc(var(--md-font-size) * 0.875);
+  line-height: 1.9;
+  letter-spacing: 0.5px;
+  color: #374151;
+}
+
+/* ==================== Blockquote (dashed box) ==================== */
+blockquote {
+  padding: 0.75em 1em;
+  border: 1px dashed #D1D5DB;
+  border-radius: 8px;
+  margin: 0 0 1.5em;
+  background: #F9FAFB;
+}
+
+blockquote > p {
+  margin: 0;
+  font-size: calc(var(--md-font-size) * 0.8125);
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* ==================== Code ==================== */
+.codespan {
+  padding: 2px 6px;
+  border: none;
+  border-radius: 4px;
+  background: #F3F4F6;
+  color: #1F2937;
+  font-size: 90%;
+  font-weight: 600;
+}
+
+pre.code__pre,
+.hljs.code__pre {
+  box-shadow: 0 4px 16px -8px rgba(15, 23, 42, 0.4);
+}
+
+/* ==================== Images ==================== */
+img {
+  border-radius: 12px;
+}
+
+figcaption,
+.md-figcaption {
+  color: #9CA3AF;
+}
+
+/* ==================== Lists ==================== */
+ol,
+ul {
+  color: #374151;
+}
+
+li {
+  margin: 0.4em 8px;
+  font-size: calc(var(--md-font-size) * 0.875);
+  line-height: 1.9;
+  color: #374151;
+}
+
+/* ==================== Horizontal rule ==================== */
+hr {
+  height: 0;
+  border-width: 1px 0 0;
+  border-color: #D1D5DB;
+  -webkit-transform: none;
+  transform: none;
+  margin: 2em 0;
+}
+
+/* ==================== Links ==================== */
+a {
+  color: var(--md-primary-color);
+}
+
+/* ==================== Tables ==================== */
+table {
+  font-size: calc(var(--md-font-size) * 0.8125);
+}
+
+th {
+  padding: 0.5em 0.75em;
+  border: none;
+  background: var(--md-primary-color);
+  color: #fff;
+  font-weight: 700;
+}
+
+td {
+  padding: 0.5em 0.75em;
+  border: none;
+  border-bottom: 1px solid #E5E7EB;
+  color: #374151;
+}
+
+/* ==================== Markup (==highlight== / ~underline~) ==================== */
+.markup-highlight {
+  padding: 0 4px;
+  border-radius: 2px;
+  background: linear-gradient(120deg, #FDE68A 0%, rgba(255, 255, 255, 0) 100%);
+  color: #111827;
+  font-weight: 600;
+}
+
+.markup-underline {
+  border-bottom: 2px solid #A7F3D0;
+  font-weight: 600;
+  text-decoration: none;
+}

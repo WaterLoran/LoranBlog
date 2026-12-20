@@ -1,0 +1,142 @@
+/**
+ * Ocean Calm — cool blue, rational & professional.
+ * Inspired by md2wechat AI theme "ocean-calm" (public style guide / palette).
+ * Use var(--md-primary-color); suggested accent #4a7c9b.
+ */
+
+/* Headings */
+h1 {
+  display: table;
+  padding: 0.15em 0;
+  margin: 2em auto 1.1em;
+  color: var(--md-primary-color);
+  background: transparent;
+  border-bottom: 1px dashed color-mix(in srgb, var(--md-primary-color) 40%, transparent);
+  font-size: calc(var(--md-font-size) * 1.3);
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+h2 {
+  display: table;
+  padding: 0.1em 0;
+  margin: 2.4em auto 1.1em;
+  color: color-mix(in srgb, var(--md-primary-color) 75%, #000 25%);
+  background: transparent;
+  border-bottom: 2px solid var(--md-primary-color);
+  border-radius: 0;
+  font-size: calc(var(--md-font-size) * 1.18);
+  font-weight: 700;
+  text-align: center;
+  box-shadow: none;
+}
+
+h3 {
+  padding: 0.2em 0 0.2em 12px;
+  margin: 1.8em 8px 0.7em 0;
+  color: color-mix(in srgb, var(--md-primary-color) 80%, #000 20%);
+  border-left: 3px solid var(--md-primary-color);
+  background: color-mix(in srgb, var(--md-primary-color) 6%, transparent);
+  border-radius: 0 6px 6px 0;
+  font-size: calc(var(--md-font-size) * 1.08);
+  line-height: 1.45;
+}
+
+h4,
+h5,
+h6 {
+  color: var(--md-primary-color);
+}
+
+/* Paragraph */
+p {
+  letter-spacing: 0.03em;
+  line-height: 1.8;
+}
+
+/* Blockquote */
+blockquote {
+  font-style: normal;
+  padding: 1em 1.15em;
+  border-left: 5px solid var(--md-primary-color);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--md-primary-color) 7%, transparent);
+  box-shadow: inset 0 0 14px color-mix(in srgb, var(--md-primary-color) 8%, transparent);
+}
+
+/* Strong */
+strong {
+  color: color-mix(in srgb, var(--md-primary-color) 80%, #000 20%);
+}
+
+/* Inline code */
+.codespan {
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--md-primary-color) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--md-primary-color) 16%, transparent);
+}
+
+/* Code blocks */
+pre.code__pre,
+.hljs.code__pre {
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--md-primary-color) 12%, transparent);
+}
+
+/* Images */
+img {
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--md-primary-color) 10%, transparent);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+/* Lists */
+ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+
+li {
+  margin: 0.4em 8px;
+}
+
+/* Horizontal rules */
+hr {
+  height: 1px;
+  border: none;
+  margin: 2em 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--md-primary-color) 35%, transparent),
+    transparent
+  );
+  transform: none;
+  -webkit-transform: none;
+}
+
+/* Tables — WeChat-safe: styles on th/td, unified border color */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 8px;
+  border: 1px solid #d5dde5;
+}
+
+th {
+  color: #ffffff;
+  background-color: var(--md-primary-color);
+  font-weight: bold;
+  border: 1px solid #d5dde5;
+  padding: 0.45em 0.75em;
+  word-break: keep-all;
+}
+
+td {
+  color: hsl(var(--foreground));
+  background-color: transparent;
+  border: 1px solid #d5dde5;
+  padding: 0.45em 0.75em;
+  word-break: keep-all;
+}

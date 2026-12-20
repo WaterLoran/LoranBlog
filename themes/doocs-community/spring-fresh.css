@@ -1,0 +1,143 @@
+/**
+ * Spring Fresh — natural green, light & lively.
+ * Inspired by md2wechat AI theme "spring-fresh" (public style guide / palette).
+ * Use var(--md-primary-color); suggested accent #6b9b7a.
+ */
+
+/* Headings */
+h1 {
+  display: table;
+  padding: 0.25em 0.4em;
+  margin: 2em auto 1.15em;
+  color: var(--md-primary-color);
+  background: transparent;
+  border-bottom: 1px dashed color-mix(in srgb, var(--md-primary-color) 35%, transparent);
+  font-size: calc(var(--md-font-size) * 1.32);
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+h2 {
+  display: table;
+  padding: 0.25em 0.85em;
+  margin: 2.3em auto 1.15em;
+  color: #fff;
+  background: var(--md-primary-color);
+  border-bottom: none;
+  border-radius: 999px;
+  font-size: calc(var(--md-font-size) * 1.15);
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--md-primary-color) 28%, transparent);
+}
+
+h3 {
+  padding: 0.25em 0.75em 0.25em 12px;
+  margin: 1.9em 8px 0.7em 0;
+  color: color-mix(in srgb, var(--md-primary-color) 75%, #000 25%);
+  border-left: 4px solid var(--md-primary-color);
+  border-radius: 0 10px 10px 0;
+  background: color-mix(in srgb, var(--md-primary-color) 9%, transparent);
+  font-size: calc(var(--md-font-size) * 1.08);
+  line-height: 1.5;
+}
+
+h4,
+h5,
+h6 {
+  color: var(--md-primary-color);
+}
+
+/* Paragraph */
+p {
+  letter-spacing: 0.04em;
+  line-height: 1.78;
+}
+
+/* Blockquote */
+blockquote {
+  font-style: italic;
+  padding: 1em 1.2em;
+  border-left: 5px solid var(--md-primary-color);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--md-primary-color) 8%, transparent);
+  box-shadow: inset 0 0 16px color-mix(in srgb, var(--md-primary-color) 10%, transparent);
+}
+
+/* Strong */
+strong {
+  color: color-mix(in srgb, var(--md-primary-color) 78%, #000 22%);
+}
+
+/* Inline code */
+.codespan {
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--md-primary-color) 9%, transparent);
+  border: 1px solid color-mix(in srgb, var(--md-primary-color) 18%, transparent);
+}
+
+/* Code blocks */
+pre.code__pre,
+.hljs.code__pre {
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--md-primary-color) 12%, transparent);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
+}
+
+/* Images */
+img {
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--md-primary-color) 12%, transparent);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding-left: 1.3em;
+}
+
+li {
+  margin: 0.45em 8px;
+}
+
+/* Horizontal rules */
+hr {
+  height: 1px;
+  border: none;
+  margin: 2.1em 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--md-primary-color) 40%, transparent),
+    transparent
+  );
+  transform: none;
+  -webkit-transform: none;
+}
+
+/* Tables — WeChat-safe: styles on th/td, unified border color */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 8px;
+  border: 1px solid #dde8dd;
+}
+
+th {
+  color: #ffffff;
+  background-color: var(--md-primary-color);
+  font-weight: bold;
+  border: 1px solid #dde8dd;
+  padding: 0.45em 0.75em;
+  word-break: keep-all;
+}
+
+td {
+  color: hsl(var(--foreground));
+  background-color: transparent;
+  border: 1px solid #dde8dd;
+  padding: 0.45em 0.75em;
+  word-break: keep-all;
+}

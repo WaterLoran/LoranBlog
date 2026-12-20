@@ -1,0 +1,178 @@
+/**
+ * 摸鱼票据 Moyu Ticket — adapted from gzh-design-skill (isjiamu/gzh-design-skill)
+ * Ticket stub aesthetic: cream paper, black rules, dashed tear lines, sharp corners.
+ * Layers on the built-in default theme (marketplace theme format).
+ * Recommended: primaryColor #059669, fontSize 14px.
+ */
+
+/* ==================== Container (cream paper) ==================== */
+section,
+#output .container {
+  padding: 8px;
+  background-color: #FFFEF8;
+  color: #555555;
+  line-height: 1.75;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== H1 ==================== */
+h1 {
+  display: block;
+  border-bottom: none;
+  margin: 1em 0 0.5em;
+  color: #1A1A1A;
+  font-size: calc(var(--md-font-size) * 1.5);
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+/* ==================== H2 (chapter title with black rule) ==================== */
+h2 {
+  display: block;
+  padding-bottom: 0.6em;
+  border-bottom: 2px solid #1A1A1A;
+  margin: 2em 0 1.5em;
+  color: #1A1A1A;
+  background: transparent;
+  font-size: calc(var(--md-font-size) * 1.125);
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+/* ==================== H3 (green left bar) ==================== */
+h3 {
+  padding-left: 8px;
+  border-left: 4px solid var(--md-primary-color);
+  margin: 1.75em 0 1em;
+  color: #1A1A1A;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  font-weight: 700;
+}
+
+/* ==================== H4-H6 ==================== */
+h4 {
+  margin: 1.5em 0 0.75em;
+  color: #1A1A1A;
+  font-size: calc(var(--md-font-size) * 0.875);
+  font-weight: 600;
+}
+
+h5,
+h6 {
+  margin: 1.25em 0 0.5em;
+  color: #1A1A1A;
+}
+
+/* ==================== Paragraph ==================== */
+p {
+  margin: 0 0 1em;
+  font-size: calc(var(--md-font-size) * 0.875);
+  line-height: 1.9;
+  letter-spacing: 0.5px;
+  color: #555555;
+}
+
+/* ==================== Blockquote (conclusion card) ==================== */
+blockquote {
+  padding: 0.875em 1em;
+  border-left: 4px solid var(--md-primary-color);
+  border-radius: 0;
+  margin: 0 0 1.5em;
+  background: #F0FDF4;
+}
+
+blockquote > p {
+  margin: 0;
+  line-height: 1.7;
+  color: #1A1A1A;
+}
+
+/* ==================== Code ==================== */
+.codespan {
+  padding: 2px 6px;
+  border: none;
+  border-radius: 4px;
+  background: #F3F4F6;
+  color: #1F2937;
+  font-size: 90%;
+  font-weight: 600;
+}
+
+pre.code__pre,
+.hljs.code__pre {
+  border-radius: 0;
+}
+
+/* ==================== Images (ticket paper frame) ==================== */
+img {
+  padding: 6px;
+  border: 1px solid #EEEEEE;
+  border-radius: 0;
+  background: #FFFFFF;
+}
+
+figcaption,
+.md-figcaption {
+  color: #999999;
+}
+
+/* ==================== Lists ==================== */
+ol,
+ul {
+  color: #555555;
+}
+
+li {
+  margin: 0.4em 8px;
+  font-size: calc(var(--md-font-size) * 0.875);
+  line-height: 1.9;
+  color: #555555;
+}
+
+/* ==================== Horizontal rule (dashed tear line) ==================== */
+hr {
+  height: 0;
+  border: none;
+  border-top: 2px dashed #A7F3D0;
+  -webkit-transform: none;
+  transform: none;
+  margin: 2em 0;
+}
+
+/* ==================== Links ==================== */
+a {
+  color: var(--md-primary-color);
+}
+
+/* ==================== Tables ==================== */
+th {
+  padding: 0.5em 0.75em;
+  border: none;
+  background: var(--md-primary-color);
+  color: #fff;
+  font-weight: 700;
+}
+
+td {
+  padding: 0.5em 0.75em;
+  border: none;
+  border-bottom: 1px solid #EEEEEE;
+  color: #555555;
+}
+
+/* ==================== Markup ==================== */
+.markup-highlight {
+  padding: 0 4px;
+  border-radius: 0;
+  background: linear-gradient(120deg, #A7F3D0 0%, rgba(167, 243, 208, 0) 100%);
+  color: #111111;
+  font-weight: 600;
+}
+
+.markup-underline {
+  border-bottom: 2px solid #A7F3D0;
+  font-weight: 600;
+  text-decoration: none;
+}

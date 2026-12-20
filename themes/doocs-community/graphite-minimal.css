@@ -1,0 +1,182 @@
+/**
+ * 石墨极简 Graphite Minimal — adapted from gzh-design-skill (isjiamu/gzh-design-skill)
+ * Grayscale minimalism: hairline rules, graphite underlines, orange reserved
+ * as a rare accent (markup-highlight). Sharp corners, no shadows.
+ * Layers on the built-in default theme (marketplace theme format).
+ * Recommended: primaryColor #52525B, fontSize 15px.
+ */
+
+/* ==================== Container ==================== */
+section,
+#output .container {
+  color: #52525B;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+/* ==================== H1 ==================== */
+h1 {
+  display: block;
+  border-bottom: none;
+  margin: 1em 0 0.5em;
+  color: #27272A;
+  font-size: calc(var(--md-font-size) * 1.5);
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-align: left;
+}
+
+/* ==================== H2 (chapter title with hairline) ==================== */
+h2 {
+  display: block;
+  padding-bottom: 1em;
+  border-bottom: 1px solid #E4E4E7;
+  margin: 3em 0 1.75em;
+  color: #27272A;
+  background: transparent;
+  font-size: calc(var(--md-font-size) * 1.25);
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* ==================== H3 (graphite left bar) ==================== */
+h3 {
+  padding-left: 12px;
+  border-left: 3px solid var(--md-primary-color);
+  margin: 1.75em 0 0.875em;
+  color: #27272A;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+/* ==================== H4-H6 ==================== */
+h4 {
+  margin: 1.5em 0 0.75em;
+  color: #27272A;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  font-weight: 800;
+}
+
+h5,
+h6 {
+  margin: 1.25em 0 0.5em;
+  color: #27272A;
+}
+
+/* ==================== Paragraph ==================== */
+p {
+  margin: 0 0 1.375em;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+  color: #52525B;
+}
+
+/* ==================== Bold (deep charcoal, not theme color) ==================== */
+strong {
+  color: #27272A;
+}
+
+/* ==================== Blockquote (light gray panel) ==================== */
+blockquote {
+  padding: 1.25em 1.375em;
+  border: 1px solid #E4E4E7;
+  border-radius: 0;
+  margin: 0 0 1.75em;
+  background: #FAFAFA;
+}
+
+blockquote > p {
+  margin: 0;
+  line-height: 1.8;
+  color: #3F3F46;
+}
+
+/* ==================== Code ==================== */
+.codespan {
+  padding: 2px 6px;
+  border: none;
+  border-radius: 4px;
+  background: #F4F4F5;
+  color: #27272A;
+  font-family: 'SF Mono', Consolas, Monaco, monospace;
+  font-size: 90%;
+}
+
+pre.code__pre,
+.hljs.code__pre {
+  border-radius: 0;
+}
+
+/* ==================== Images ==================== */
+img {
+  border-radius: 0;
+}
+
+figcaption,
+.md-figcaption {
+  color: #A1A1AA;
+}
+
+/* ==================== Lists ==================== */
+ol,
+ul {
+  color: #52525B;
+}
+
+li {
+  margin: 0.4em 8px;
+  font-size: calc(var(--md-font-size) * 0.9375);
+  line-height: 1.8;
+  color: #52525B;
+}
+
+/* ==================== Horizontal rule (hairline, generous whitespace) ==================== */
+hr {
+  height: 0;
+  border-width: 1px 0 0;
+  border-color: #E4E4E7;
+  -webkit-transform: none;
+  transform: none;
+  margin: 3em 0;
+}
+
+/* ==================== Links ==================== */
+a {
+  color: var(--md-primary-color);
+}
+
+/* ==================== Tables ==================== */
+th {
+  padding: 0.5em 0.75em;
+  border: none;
+  background: #27272A;
+  color: #fff;
+  font-weight: 700;
+}
+
+td {
+  padding: 0.5em 0.75em;
+  border: none;
+  border-bottom: 1px solid #E4E4E7;
+  color: #52525B;
+}
+
+/* ==================== Markup ==================== */
+.markup-highlight {
+  padding: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, transparent 60%, #E4E4E7 60%);
+  color: #27272A;
+  font-weight: 700;
+}
+
+.markup-underline {
+  border-bottom: 2px solid var(--md-primary-color);
+  color: #27272A;
+  font-weight: 600;
+  text-decoration: none;
+}

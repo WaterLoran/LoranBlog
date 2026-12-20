@@ -1,0 +1,183 @@
+:root {
+  /* ===== 主题色 ===== */
+  --primary: #4A7B9D;
+  --primary-rgb: 74, 123, 157;
+  --primary-light: rgba(74, 123, 157, 0.06);
+  --primary-border: rgba(74, 123, 157, 0.15);
+  --primary-shadow: rgba(74, 123, 157, 0.08);
+  /* ===== 下划线 ===== */
+  --underline-color: rgba(74, 123, 157, 0.6);
+  --link-underline: rgba(74, 123, 157, 0.3);
+  /* ===== 渐变分割线 ===== */
+  --hr-gradient-start: rgba(74, 123, 157, 0);
+  --hr-gradient-mid: rgba(74, 123, 157, 0.5);
+}
+/* 顶层容器样式 */
+container {
+  text-align: center !important;
+  line-height: 1.75 !important;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif !important;
+  color: #333 !important;
+  padding: 10px 20px !important;
+}
+h1 {
+  display: table !important;
+  padding: 0.5em 1em 0.8em 1em !important;
+  border-bottom: 2px solid var(--underline-color) !important;
+  margin: 2em auto 1.2em !important;
+  color: #1a1a1a !important;
+  font-size: 1em !important;
+  font-weight: bold !important;
+  text-align: center !important;
+  letter-spacing: 0.05em !important;
+}
+/* 二级标题样式 — 编号在上，标题在下 */
+h2 {
+  position: relative !important;
+  margin: 1.25em 0 1.25em !important;
+  padding: 0 !important;
+  font-size: 1.3em !important;
+  font-weight: bold !important;
+  color: #1a1a1a !important;
+  border-left: none !important;
+  border-bottom: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+h2::before {
+  content:  "0" attr(id) !important;
+  display: block !important;
+  font-size: 1em !important;
+  font-weight: 700 !important;
+  color: var(--primary) !important;
+  letter-spacing: 0.1em !important;
+  margin-bottom: 4px !important;
+  line-height: 1 !important;
+  text-align: left !important;
+}
+/* 通过 h2 的 content span 添加编号 */
+h2 .content {
+  display: block !important;
+}
+/* 三级标题样式 */
+h3 {
+  padding-left: 12px !important;
+  font-size: 1.2em !important;
+  font-weight: bold !important;
+  color: var(--primary) !important;
+  border-left: 4px solid var(--primary) !important;
+  line-height: 2em !important;
+  margin: 2em 8px 0.75em 0 !important;
+  background: transparent !important;
+  border-radius: 0 4px 4px 0 !important;
+}
+/* 四级标题样式 */
+h4 {
+  margin: 1.8em 8px 0.6em !important;
+  color: var(--primary) !important;
+  font-size: 1.1em !important;
+  font-weight: bold !important;
+  border-radius: 4px !important;
+}
+/* 五级标题样式 */
+h5 {
+  margin: 1.5em 8px 0.5em !important;
+  color: #555 !important;
+  font-size: 1em !important;
+  font-weight: bold !important;
+}
+/* 六级标题样式 */
+h6 {
+  margin: 1.2em 8px 0.4em !important;
+  font-size: 0.95em !important;
+  color: #666 !important;
+  font-weight: bold !important;
+}
+/* 图片样式 — 圆角 + 微阴影 */
+image {
+  display: block !important;
+  width: 90% !important;
+  margin: 1em auto !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px var(--primary-shadow) !important;
+  border: none !important;
+}
+/* 引用样式 */
+blockquote {
+  font-style: normal !important;
+  padding: 0.1em 1.2em !important;
+  border-left: 4px solid var(--primary) !important;
+  border-radius: 0 6px 6px 0 !important;
+  color: #555 !important;
+  background: var(--primary-light) !important;
+  margin: 1.5em 8px !important;
+  border-top: none !important;
+  border-right: none !important;
+  border-bottom: none !important;
+}
+/* 段落样式 */
+p {
+  margin: 1.2em 8px !important;
+  letter-spacing: 0.1em !important;
+  color: #333 !important;
+  text-align: justify !important;
+  word-break: break-all !important;
+  line-height: 1.75 !important;
+  font-size: 15px !important;
+}
+/* 行内代码样式 */
+.codespan {
+  font-size: 90% !important;
+  color: #396380 !important;
+  background: rgba(74, 123, 157, 0.1) !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  font-family: "SF Mono", "Fira Code", Consolas, Monaco, monospace !important;
+}
+/* 粗体样式 */
+strong {
+  color: var(--primary) !important;
+  font-weight: bold !important;
+  font-size: inherit !important;
+}
+hr {
+  height: 6px !important;
+  border: none !important;
+  -webkit-transform-origin: 0 0 !important;
+  -webkit-transform: scale(1, 0.5) !important;
+  transform-origin: 0 0 !important;
+  transform: scale(1, 0.5) !important;
+  margin: 2.5em 0 !important;
+  background: linear-gradient(
+    to right,
+    var(--hr-gradient-start),
+    var(--hr-gradient-mid),
+    var(--hr-gradient-start)
+  ) !important;
+  position: relative !important;
+}
+a {
+  color: var(--primary) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid var(--link-underline) !important;
+  font-style: italic !important;
+}
+ol,
+ul{
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+/* 列表项样式 */
+li {
+  display: block !important;
+  margin: 0.5em 8px !important;
+  color: #333 !important;
+  line-height: 1.75 !important;
+  font-size: 15px !important;
+}
+
+img {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}

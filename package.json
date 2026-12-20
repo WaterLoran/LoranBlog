@@ -8,7 +8,10 @@
   },
   "scripts": {
     "docs:dev": "vuepress dev docs",
-    "docs:build": "vuepress build docs"
+    "docs:build": "vuepress build docs",
+    "richtext": "node tools/richtext.mjs",
+    "richtext:draft": "node tools/wechat-draft.mjs",
+    "richtext:themes:sync": "node tools/sync-doocs-community-themes.mjs"
   },
   "keywords": [],
   "author": "",
